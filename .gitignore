@@ -1,0 +1,31 @@
+# Android / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build folders
+/build/
+app/build/
+
+# Generated files
+captures/
+outputs/
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Misc
+/bin/
+gen/

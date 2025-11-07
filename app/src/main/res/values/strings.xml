@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Library Manager</string>
+    <string name="add">Add Book</string>
+</resources>
